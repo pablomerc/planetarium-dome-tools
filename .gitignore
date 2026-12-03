@@ -5,3 +5,6 @@ __pycache__/
 # Large local assets — kept out of git
 resources/
 outputs/
+
+external/
+.venv/

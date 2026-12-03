@@ -31,6 +31,17 @@ accept bare filenames (resolved against `resources/` and `outputs/`) or full pat
 | `project_paths.py` | Shared helper for resolving input/output paths against `resources/` and `outputs/`. |
 | `_make_reveal.py` | One-off helper that stitches an animation GIF and a final still into a single "reveal" GIF. |
 
+### `winter_ball/`: real-sky loops for the MIT Astrophysics Winter Ball (Dec 2026)
+
+Self-contained renderer (`domesky.py`) plus one script per movie: `sky_show.py`
+(tonight's sky over Cambridge / Geminids), `solar_system.py`, `star_trails.py`,
+`orientation_test.py`, and `verify.py` (independent skyfield position and orientation
+checks). Needs `skyfield` (a local `.venv` was used) and ffmpeg with libx264. Data
+(HYG v4.1 stars, Stellarium modern constellation lines, DE421) goes in `resources/sky/`.
+Outputs, a playback README and CREDITS are in `outputs/winter_ball/`.
+**Handedness note:** these masters use the standard domemaster handedness (as seen from
+inside, front at top). That matches `flat_to_dome.py --mirror`, not its default.
+
 ## Examples
 
 ```bash
